@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zetark - Connexion / Inscription</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="nos-services.html">Nos Services</a>
+            <a href="qui-sommes-nous">Qui Sommes-Nous ?</a>
+            <a href="contact.html">Contact</a>
+            <a href="simulation.html">Simulation</a>
+            <a href="forfait.html">Nos Forfaits</a>
+            <a href="connection.html">Log In/Sign Up</a>
+        </nav>
+    </header>
+
+    <!-- Modal Nos Services -->
+    <div id="modalOverlay" class="modal-overlay">
+        <div class="modal-content">
+            <button id="closeModal" class="close-btn">&times;</button>
+            
+            <div class="services-grid">
+                <a href="#internet" class="service-card">
+                    <h3>Internet</h3>
+                    <p>Internet Par Fibre Dédiée, Mutualisée, Backup 4G, Partout En France Et Aux Meilleurs Prix.</p>
+                </a>
+
+                <a href="#telephonie" class="service-card">
+                    <h3>Téléphonie</h3>
+                    <p>Téléphonie IP, Téléphonie Mobile Avec Ou Sans Matériel. Studio Pour Vos Messages D'accueil. Avec Le Service En Plus.</p>
+                </a>
+
+                <a href="#cybersecurite" class="service-card">
+                    <h3>Cybersécurité</h3>
+                    <p>Antivirus, Chiffrement, Pare-Feu Et Sauvegarde Externalisée, Les Indispensables Du Quotidien.</p>
+                </a>
+
+                <a href="#hebergement" class="service-card">
+                    <h3>Hébergement</h3>
+                    <p>Partage De Fichiers, Serveurs Hébergés, Messagerie, Dématérialisation. Tout Pour La Productivité.</p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Auth Section -->
+    <section class="auth-section">
+        <div class="auth-container">
+            <h1>Espace Client</h1>
+            
+            <div class="auth-tabs">
+                <button class="auth-tab active" id="loginTab">Connexion</button>
+                <button class="auth-tab" id="signupTab">Inscription</button>
+            </div>
+
+            <!-- Formulaire de Connexion -->
+            <div class="auth-form-container" id="loginForm">
+                <h2>Connectez-vous à votre compte</h2>
+                
+                <form id="loginFormElement">
+                    <div class="form-group">
+                        <label for="loginEmail">Email <span class="required">*</span></label>
+                        <input type="email" id="loginEmail" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginPassword">Mot de passe <span class="required">*</span></label>
+                        <input type="password" id="loginPassword" name="password" required>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="rememberMe">
+                            Se souvenir de moi
+                        </label>
+                        <a href="#" class="forgot-password">Mot de passe oublié ?</a>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Se connecter</button>
+                </form>
+
+                <div id="loginMessage" class="form-message"></div>
+            </div>
+
+            <!-- Formulaire d'Inscription -->
+            <div class="auth-form-container hidden" id="signupForm">
+                <h2>Créez votre compte</h2>
+                
+                <form id="signupFormElement">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="signupNom">Nom <span class="required">*</span></label>
+                            <input type="text" id="signupNom" name="nom" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="signupPrenom">Prénom <span class="required">*</span></label>
+                            <input type="text" id="signupPrenom" name="prenom" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signupEmail">Email <span class="required">*</span></label>
+                        <input type="email" id="signupEmail" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signupTelephone">Numéro de téléphone <span class="required">*</span></label>
+                        <input type="tel" id="signupTelephone" name="telephone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signupEntreprise">Nom de l'entreprise</label>
+                        <input type="text" id="signupEntreprise" name="entreprise">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="signupPassword">Mot de passe <span class="required">*</span></label>
+                            <input type="password" id="signupPassword" name="password" required>
+                            <small>Minimum 8 caractères</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="signupConfirmPassword">Confirmer le mot de passe <span class="required">*</span></label>
+                            <input type="password" id="signupConfirmPassword" name="confirmPassword" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="acceptTerms" required>
+                            J'accepte les <a href="#" class="inline-link">conditions générales</a> et la <a href="#" class="inline-link">politique de confidentialité</a>
+                        </label>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="newsletter">
+                            Je souhaite recevoir les actualités et offres de Zetark
+                        </label>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Créer mon compte</button>
+                </form>
+
+                <div id="signupMessage" class="form-message"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Zetark - Tous droits réservés</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

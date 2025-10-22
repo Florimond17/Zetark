@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zetark - Accueil</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="nav-dropdown">
+                <a href="nos-services.html" class="nav-link-services">NOS SERVICES</a>
+                <div class="dropdown-menu">
+                    <div class="dropdown-item has-submenu">
+                        <a href="forfaits.html#internet">INTERNET</a>
+                        <div class="submenu">
+                            <a href="forfaits.html#internet">Fibre Dédiée</a>
+                            <a href="forfaits.html#internet">Fibre Mutualisée</a>
+                            <a href="forfaits.html#internet">Backup 4G</a>
+                        </div>
+                    </div>
+                    
+                    <div class="dropdown-item has-submenu">
+                        <a href="forfaits.html#telephonie">TÉLÉPHONIE</a>
+                        <div class="submenu">
+                            <a href="forfaits.html#telephonie">Téléphonie IP</a>
+                            <a href="forfaits.html#telephonie">Wildix</a>
+                            <a href="forfaits.html#telephonie">Téléphonie Mobile</a>
+                            <a href="forfaits.html#telephonie">Zetark Studio</a>
+                        </div>
+                    </div>
+                    
+                    <div class="dropdown-item has-submenu">
+                        <a href="cyberattaque.html">CYBERSÉCURITÉ</a>
+                        <div class="submenu">
+                            <a href="cyberattaque.html">Antivirus</a>
+                            <a href="cyberattaque.html">Pare-feu</a>
+                            <a href="cyberattaque.html">Sauvegarde</a>
+                            <a href="cyberattaque.html">Chiffrement</a>
+                        </div>
+                    </div>
+                    
+                    <div class="dropdown-item has-submenu">
+                        <a href="forfaits.html#hebergement">HÉBERGEMENT</a>
+                        <div class="submenu">
+                            <a href="forfaits.html#hebergement">Serveurs Hébergés</a>
+                            <a href="forfaits.html#hebergement">Messagerie</a>
+                            <a href="forfaits.html#hebergement">Partage de Fichiers</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="qui-sommes-nous.html">Qui Sommes-Nous ?</a>
+            <a href="contact.html">Contact</a>
+            <a href="simulation.html">Simulation</a>
+            <a href="forfait.html">Nos Forfaits</a>
+            <a href="cyberattaque.html">Urgence Cyber-Attaque ?</a>
+            <a href="parrainage.html">Parrainage</a>
+            <a href="connection.html">Log In/Sign Up</a>
+        </nav>
+    </header>
+
+    <!-- Modal Nos Services -->
+    <div id="modalOverlay" class="modal-overlay">
+        <div class="modal-content">
+            <button id="closeModal" class="close-btn">&times;</button>
+            
+            <div class="services-grid">
+                <a href="#internet" class="service-card">
+                    <h3>Internet</h3>
+                    <p>Internet Par Fibre Dédiée, Mutualisée, Backup 4G, Partout En France Et Aux Meilleurs Prix.</p>
+                </a>
+
+                <a href="#telephonie" class="service-card">
+                    <h3>Téléphonie</h3>
+                    <p>Téléphonie IP, Téléphonie Mobile Avec Ou Sans Matériel. Studio Pour Vos Messages D'accueil. Avec Le Service En Plus.</p>
+                </a>
+
+                <a href="#cybersecurite" class="service-card">
+                    <h3>Cybersécurité</h3>
+                    <p>Antivirus, Chiffrement, Pare-Feu Et Sauvegarde Externalisée, Les Indispensables Du Quotidien.</p>
+                </a>
+
+                <a href="#hebergement" class="service-card">
+                    <h3>Hébergement</h3>
+                    <p>Partage De Fichiers, Serveurs Hébergés, Messagerie, Dématérialisation. Tout Pour La Productivité.</p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Logo Section -->
+    <section class="logo-section">
+        <div class="logo-icon">🎯</div>
+        <h1>zetark</h1>
+        <p>Banderole Qui Défile Avec Leurs Clients</p>
+    </section>
+
+    <!-- Urgence Cyber-Attaque Banner -->
+    <section class="urgence-banner">
+        <a href="cyberattaque.html" class="urgence-btn">Urgence Cyber-Attaque</a>
+    </section>
+
+    <!-- Carousel Partners -->
+    <section class="carousel-section">
+        <h2>ZETARK EST MEMBRE DE</h2>
+        
+        <div class="carousel-container">
+            <button id="prevBtn" class="carousel-btn">&lsaquo;</button>
+
+            <div class="carousel-slide">
+                <div class="partner-logo">🇫🇷</div>
+                <h3 class="partner-name">La French Tech</h3>
+            </div>
+
+            <button id="nextBtn" class="carousel-btn">&rsaquo;</button>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="services-section">
+        <div class="services-grid-main">
+            <div class="service-box">
+                <h3>Internet</h3>
+                <p>Internet Par Fibre Dédiée, Mutualisée, Backup 4G, Partout En France Et Aux Meilleurs Prix.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Téléphonie</h3>
+                <p>Téléphonie IP, Téléphonie Mobile Avec Ou Sans Matériel. Studio Pour Vos Messages D'accueil. Avec Le Service En Plus.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Cybersécurité</h3>
+                <p>Antivirus, Chiffrement, Pare-Feu Et Sauvegarde Externalisée, Les Indispensables Du Quotidien.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Hébergement</h3>
+                <p>Partage De Fichiers, Serveurs Hébergés, Messagerie, Dématérialisation. Tout Pour La Productivité.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Zetark - Tous droits réservés</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

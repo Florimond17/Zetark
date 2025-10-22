@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zetark - Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="index.html">ACCUEIL</a>
+            
+            <div class="nav-dropdown">
+                <a href="nos-services.html" class="nav-link-services">NOS SERVICES</a>
+                <div class="dropdown-menu">
+                    <div class="dropdown-item has-submenu">
+                        <a href="forfaits.html#internet">INTERNET</a>
+                        <div class="submenu">
+                            <a href="forfaits.html#internet">Fibre Dédiée</a>
+                            <a href="forfaits.html#internet">Fibre Mutualisée</a>
+                            <a href="forfaits.html#internet">Backup 4G</a>
+                        </div>
+                    </div>
+                    
+                    <div class="dropdown-item has-submenu">
+                        <a href="forfaits.html#telephonie">TÉLÉPHONIE</a>
+                        <div class="submenu">
+                            <a href="forfaits.html#telephonie">Téléphonie IP</a>
+                            <a href="forfaits.html#telephonie">Wildix</a>
+                            <a href="forfaits.html#telephonie">Téléphonie Mobile</a>
+                            <a href="forfaits.html#telephonie">Zetark Studio</a>
+                        </div>
+                    </div>
+                    
+                    <div class="dropdown-item has-submenu">
+                        <a href="cyberattaque.html">CYBERSÉCURITÉ</a>
+                        <div class="submenu">
+                            <a href="cyberattaque.html">Antivirus</a>
+                            <a href="cyberattaque.html">Pare-feu</a>
+                            <a href="cyberattaque.html">Sauvegarde</a>
+                            <a href="cyberattaque.html">Chiffrement</a>
+                        </div>
+                    </div>
+                    
+                    <div class="dropdown-item has-submenu">
+                        <a href="forfaits.html#hebergement">HÉBERGEMENT</a>
+                        <div class="submenu">
+                            <a href="forfaits.html#hebergement">Serveurs Hébergés</a>
+                            <a href="forfaits.html#hebergement">Messagerie</a>
+                            <a href="forfaits.html#hebergement">Partage de Fichiers</a>
+                        </div>
+                    </div>
+                    
+                    <div class="dropdown-item">
+                        <a href="nos-services.html">EQUIPEMENTS INFORMATIQUES</a>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="qui-sommes-nous.html">QUI SOMMES-NOUS ?</a>
+            <a href="contact.html">CONTACT</a>
+            <a href="simulation.html">SIMULATION</a>
+            <a href="forfaits.html">NOS FORFAITS</a>
+            <a href="parrainage.html">PARRAINAGE</a>
+            <a href="login.html">ESPACE CLIENT</a>
+        </nav>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="contact-container">
+            <h1>Contactez-Nous</h1>
+            <p class="subtitle">Nous sommes à votre écoute pour répondre à toutes vos questions</p>
+
+            <div class="contact-grid">
+                <!-- Formulaire de contact -->
+                <div class="form-container">
+                    <h2>✉️ Envoyez-nous un message</h2>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="nom">Nom <span class="required">*</span></label>
+                            <input type="text" id="nom" name="nom" required placeholder="Votre nom">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="prenom">Prénom <span class="required">*</span></label>
+                            <input type="text" id="prenom" name="prenom" required placeholder="Votre prénom">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" required placeholder="votre@email.fr">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telephone">Numéro de téléphone <span class="required">*</span></label>
+                            <input type="tel" id="telephone" name="telephone" required placeholder="06 12 34 56 78">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="sujet">Sujet</label>
+                            <select id="sujet" name="sujet">
+                                <option value="information">Demande d'information</option>
+                                <option value="devis">Demande de devis</option>
+                                <option value="support">Support technique</option>
+                                <option value="partenariat">Partenariat</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message <span class="required">*</span></label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Votre message..."></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">📤 Envoyer le message</button>
+                    </form>
+
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+
+                <!-- Informations de contact -->
+                <div class="info-container">
+                    <h2>📋 Nos Coordonnées</h2>
+
+                    <!-- Local 1 -->
+                    <div class="info-box">
+                        <h3>📍 Bureau Principal - Coudekerque-Branche</h3>
+                        <p class="address">
+                            123 Avenue de la République<br>
+                            59210 Coudekerque-Branche<br>
+                            France
+                        </p>
+                        <p class="phone">
+                            <strong>Téléphone :</strong> +33 3 28 XX XX XX
+                        </p>
+                        <p class="email-info">
+                            <strong>Email :</strong> contact@zetark.fr
+                        </p>
+                    </div>
+
+                    <!-- Local 2 -->
+                    <div class="info-box">
+                        <h3>📍 Bureau Secondaire - Dunkerque</h3>
+                        <p class="address">
+                            45 Rue du Port<br>
+                            59140 Dunkerque<br>
+                            France
+                        </p>
+                        <p class="phone">
+                            <strong>Téléphone :</strong> +33 3 28 YY YY YY
+                        </p>
+                        <p class="email-info">
+                            <strong>Email :</strong> dunkerque@zetark.fr
+                        </p>
+                    </div>
+
+                    <!-- Horaires -->
+                    <div class="info-box horaires">
+                        <h3>🕒 Horaires d'Ouverture</h3>
+                        <div class="horaires-grid">
+                            <div class="horaire-line">
+                                <span class="jour">Lundi - Vendredi :</span>
+                                <span class="heures">9h00 - 18h00</span>
+                            </div>
+                            <div class="horaire-line">
+                                <span class="jour">Samedi :</span>
+                                <span class="heures">9h00 - 12h00</span>
+                            </div>
+                            <div class="horaire-line closed">
+                                <span class="jour">Dimanche :</span>
+                                <span class="heures">Fermé</span>
+                            </div>
+                        </div>
+                        <p class="note">* Fermé les jours fériés</p>
+                    </div>
+
+                    <!-- Urgence -->
+                    <div class="info-box urgence">
+                        <h3>🚨 Urgence Cyber-Attaque</h3>
+                        <p class="urgence-text">
+                            En cas d'urgence cybersécurité, contactez-nous 24h/24 et 7j/7
+                        </p>
+                        <p class="urgence-phone">
+                            <strong>☎ 0800 XXX XXX</strong> (Gratuit)
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Zetark - Tous droits réservés | Solutions IT & Télécommunications</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>

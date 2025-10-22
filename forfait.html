@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zetark - Nos Forfaits</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="nos-services.html">Nos Services</a>
+            <a href="qui-sommes-nous">Qui Sommes-Nous ?</a>
+            <a href="contact.html">Contact</a>
+            <a href="simulation.html">Simulation</a>
+            <a href="connection.html">Log In/Sign Up</a>
+        </nav>
+    </header>
+
+    <!-- Modal Nos Services -->
+    <div id="modalOverlay" class="modal-overlay">
+        <div class="modal-content">
+            <button id="closeModal" class="close-btn">&times;</button>
+            
+            <div class="services-grid">
+                <a href="#internet" class="service-card">
+                    <h3>Internet</h3>
+                    <p>Internet Par Fibre Dédiée, Mutualisée, Backup 4G, Partout En France Et Aux Meilleurs Prix.</p>
+                </a>
+
+                <a href="#telephonie" class="service-card">
+                    <h3>Téléphonie</h3>
+                    <p>Téléphonie IP, Téléphonie Mobile Avec Ou Sans Matériel. Studio Pour Vos Messages D'accueil. Avec Le Service En Plus.</p>
+                </a>
+
+                <a href="#cybersecurite" class="service-card">
+                    <h3>Cybersécurité</h3>
+                    <p>Antivirus, Chiffrement, Pare-Feu Et Sauvegarde Externalisée, Les Indispensables Du Quotidien.</p>
+                </a>
+
+                <a href="#hebergement" class="service-card">
+                    <h3>Hébergement</h3>
+                    <p>Partage De Fichiers, Serveurs Hébergés, Messagerie, Dématérialisation. Tout Pour La Productivité.</p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="pricing-hero">
+        <div class="pricing-hero-content">
+            <h1>Nos Forfaits</h1>
+            <p class="hero-subtitle">Des solutions adaptées à chaque besoin et budget</p>
+        </div>
+    </section>
+
+    <!-- Filtres de catégories -->
+    <section class="pricing-filters">
+        <div class="filters-container">
+            <button class="filter-btn active" data-category="all">Tous les forfaits</button>
+            <button class="filter-btn" data-category="internet">Internet</button>
+            <button class="filter-btn" data-category="telephonie">Téléphonie</button>
+            <button class="filter-btn" data-category="cybersecurite">Cybersécurité</button>
+            <button class="filter-btn" data-category="hebergement">Hébergement</button>
+        </div>
+    </section>
+
+    <!-- Forfaits Internet -->
+    <section class="pricing-section" data-category="internet">
+        <div class="pricing-container">
+            <h2 class="pricing-category-title">📡 Forfaits Internet</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Fibre Mutualisée</h3>
+                        <div class="pricing-badge">Économique</div>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-amount">49.99€</span>
+                        <span class="price-period">/mois</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Débit jusqu'à 1 Gb/s</li>
+                        <li>✓ Installation incluse</li>
+                        <li>✓ Support technique 5j/7</li>
+                        <li>✓ IPv4 fixe</li>
+                        <li>✓ Engagement 12 mois</li>
+                    </ul>
+                    <a href="contact.html" class="pricing-btn">Souscrire</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="pricing-ribbon">Recommandé</div>
+                    <div class="pricing-header">
+                        <h3>Fibre Dédiée</h3>
+                        <div class="pricing-badge">Professionnel</div>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-amount">99.99€</span>
+                        <span class="price-period">/mois</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Débit garanti jusqu'à 1 Gb/s</li>
+                        <li>✓ Installation incluse</li>
+                        <li>✓ Support technique 24/7</li>
+                        <li>✓ IPv4 fixes (x5)</li>
+                        <li>✓ GTR 4h</li>
+                        <li>✓ Sans engagement</li>
+                    </ul>
+                    <a href="contact.html" class="pricing-btn">Souscrire</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Fibre Premium</h3>
+                        <div class="pricing-badge">Entreprise</div>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-amount">149.99€</span>
+                        <span class="price-period">/mois</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Débit garanti jusqu'à 10 Gb/s</li>
+                        <li>✓ Installation prioritaire</li>
+                        <li>✓ Support dédié 24/7</li>
+                        <li>✓ IPv4 fixes (x10)</li>
+                        <li>✓ GTR 2h</li>
+                        <li>✓ Lien de secours inclus</li>
+                    </ul>
+                    <a href="contact.html" class="pricing-btn">Souscrire</a>
+                </div>
+            </div>
+
+            <!-- Option Backup -->
+            <div class="pricing-addon">
+                <h4>🔄 Option Backup 4G</h4>
+                <p>Assurez la continuité de votre connexion avec un lien de secours 4G automatique</p>
+                <span class="addon-price">+29.99€/mois</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Forfaits Téléphonie -->
+    <section class="pricing-section" data-category="telephonie">
+        <div class="pricing-container">
+            <h2 class="pricing-category-title">📞 Forfaits Téléphonie</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Basic</h3>
+                        <div class="pricing-badge">Essentiel</div>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-amount">19.99€</span>
+                        <span class="price-period">/mois</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ 1 ligne téléphonique</li>
+                        <li>✓ Appels illimités France</li>
+                        <li>✓ Messagerie vocale</li>
+                        <li>✓ Portabilité numéro</li>
+                        <li>✓ Application mobile</li>
+                    </ul>
+                    <a href="contact.html" class="pricing-btn">Souscrire</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="pricing-ribbon">Recommandé</div>
+                    <div class="pricing-header">
+                        <h3>Standard</h3>
+                        <div class="pricing-badge">PME</div>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-amount">39.99€</span>
+                        <span class="price-period">/mois</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Jusqu'à 5 lignes</li>
+                        <li>✓ Appels illimités International</li>
+                        <li>✓ Standard téléphonique</li>
+                        <li>✓ Messagerie vocale avancée</li>
+                        <li>✓ Statistiques d'appels</li>
+                        <li>✓ Plages horaires</li>
+                    </ul>
+                    <a href="contact.html" class="pricing-btn">Souscrire</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Premium</h3>
+                        <div class="pricing-badge">Entreprise</div>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-amount">59.99€</span>
+                        <span class="price-period">/mois</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Lignes illimitées</li>
+                        <li>✓ Tous les appels inclus</li>
+                        <li>✓ Standard intelligent</li>
+                        <li>✓ Intégration CRM</li>
+                        <li>✓ Enregistrement d'appels</li>
+                        <li>✓ Support prioritaire</li>
+                    </ul>
+                    <a href="contact.html" class="pricing-btn">Souscrire</a>
+                </div>
+            </div>
+
+            <!-- Options Téléphonie -->
+            <div class="pricing-addon">
+                <h4>📱 Lignes mobiles professionnelles</h4>
+                <p>Ajoutez des lignes mobiles à votre forfait téléphonie</p>
+                <span class="addon-price">15€/ligne/mois</span>
+            </div>
+            <div class="pricing-addon">
+                <h4>🎙️ Studio messages d'accueil</h4>
+                <p>Message professionnel enregistré en studio</p>
+                <span class="addon-price">99€ (unique)</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Forfaits Cybersécurité -->
+    <section class="pricing-section" data-category="cybersecurite">
+        <div class="pricing-container">
+            <h2 class="pricing-category-title">🔒 Forfaits Cybersécurité</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Protection Basic</h3>
+                        <div class="pricing-badge">Débutant</div>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-amount">9.99€</span>
+                        <span class="price-period">/mois</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Antivirus Pro</li>
+                        <li>✓ Protection en temps réel</li>
+                        <li>✓ Mises à jour automatiques</li>
+                        <li>✓ Support email</li>
+                    </ul>
+                    <a href="contact.html" class="pricing-btn">Souscrire</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="pricing-ribbon">Recommandé</div>
+                    <div class="pricing-header">
+                        <h3>Protection Complète</h3>
+                        <div class="pricing-badge">PME</div>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-amount">49.99€</span>
+                        <span class="price-period">/mois</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Antivirus Pro</li>
+                        <li>✓ Pare-feu avancé</li>
+                        <li>✓ Protection emails</li>
+                        <li>✓ Sauvegarde externalisée (50 Go)</li>
+                        <li>✓ Monitoring 24/7</li>
+                        <li>✓ Support téléphonique</li>
+                    </ul>
+                    <a href="contact.html" class="pricing-btn">Souscrire</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Protection Premium</h3>
+                        <div class="pricing-badge">Entreprise</div>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-amount">99.99€</span>
+                        <span class="price-period">/mois</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Tous les services inclus</li>
+                        <li>✓ Chiffrement des données</li>
+                        <li>✓ Sauvegarde externalisée (500 Go)</li>
+                        <li>✓ Audit de sécurité annuel</li>
+                        <li>✓ Formation utilisateurs</li>
+                        <li>✓ Intervention prioritaire</li>
+                    </ul>
+                    <a href="contact.html" class="pricing-btn">Souscrire</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Forfaits Hébergement -->
+    <section class="pricing-section" data-category="hebergement">
+        <div class="pricing-container">
+            <h2 class="pricing-category-title">☁️ Forfaits Hébergement</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Serveur Basic</h3>
+                        <div class="pricing-badge">Starter</div>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-amount">79.99€</span>
+                        <span class="price-period">/mois</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ 2 vCPU</li>
+                        <li>✓ 4 Go RAM</li>
+                        <li>✓ 100 Go SSD</li>
+                        <li>✓ Bande passante 100 Mbps</li>
+                        <li>✓ Sauvegarde quotidienne</li>
+                        <li>✓ Support 5j/7</li>
+                    </ul>
+                    <a href="contact.html" class="pricing-btn">Souscrire</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="pricing-ribbon">Recommandé</div>
+                    <div class="pricing-header">
+                        <h3>Serveur Standard</h3>
+                        <div class="pricing-badge">Business</div>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-amount">149.99€</span>
+                        <span class="price-period">/mois</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ 4 vCPU</li>
+                        <li>✓ 8 Go RAM</li>
+                        <li>✓ 250 Go SSD</li>
+                        <li>✓ Bande passante 500 Mbps</li>
+                        <li>✓ Sauvegarde automatique</li>
+                        <li>✓ Support 24/7</li>
+                        <li>✓ Monitoring inclus</li>
+                    </ul>
+                    <a href="contact.html" class="pricing-btn">Souscrire</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Serveur Premium</h3>
+                        <div class="pricing-badge">Enterprise</div>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-amount">299.99€</span>
+                        <span class="price-period">/mois</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ 8 vCPU</li>
+                        <li>✓ 16 Go RAM</li>
+                        <li>✓ 500 Go SSD</li>
+                        <li>✓ Bande passante 1 Gbps</li>
+                        <li>✓ Haute disponibilité</li>
+                        <li>✓ Support dédié 24/7</li>
+                        <li>✓ Configuration sur mesure</li>
+                    </ul>
+                    <a href="contact.html" class="pricing-btn">Souscrire</a>
+                </div>
+            </div>
+
+            <!-- Options Hébergement -->
+            <div class="pricing-addon">
+                <h4>📧 Messagerie professionnelle</h4>
+                <p>Boîtes email avec votre nom de domaine</p>
+                <span class="addon-price">5.99€/utilisateur/mois</span>
+            </div>
+            <div class="pricing-addon">
+                <h4>📁 Partage de fichiers</h4>
+                <p>Solution de partage et collaboration sécurisée</p>
+                <span class="addon-price">39.99€/mois</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Personnalisation -->
+    <section class="custom-section">
+        <div class="custom-content">
+            <h2>Besoin d'une Solution Sur Mesure ?</h2>
+            <p>Nos forfaits ne correspondent pas exactement à vos besoins ? Nous créons des solutions personnalisées adaptées à votre entreprise.</p>
+            <div class="custom-buttons">
+                <a href="simulation.html" class="cta-btn primary">Faire une Simulation</a>
+                <a href="contact.html" class="cta-btn secondary">Nous Contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Zetark - Tous droits réservés</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

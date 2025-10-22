@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zetark - Programme de Parrainage</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="nos-services.html">Nos Services</a>
+            <a href="qui-sommes-nous.html">Qui Sommes-Nous ?</a>
+            <a href="contact.html">Contact</a>
+            <a href="simulation.html">Simulation</a>
+            <a href="forfaits.html">Nos Forfaits</a>
+            <a href="login.html">Log In/Sign Up</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="parrainage-hero">
+        <div class="parrainage-hero-content">
+            <h1>Programme de Parrainage</h1>
+            <p class="hero-subtitle">Recommandez Zetark et profitez d'avantages exclusifs</p>
+        </div>
+    </section>
+
+    <!-- Comment ça marche -->
+    <section class="parrainage-how">
+        <div class="parrainage-container">
+            <h2 class="section-title">Comment Ça Marche ?</h2>
+            <div class="how-steps">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">👤</div>
+                    <h3>Parrainez</h3>
+                    <p>Recommandez Zetark à votre réseau professionnel. Remplissez le formulaire avec les coordonnées de votre filleul.</p>
+                </div>
+
+                <div class="step-arrow">→</div>
+
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">📞</div>
+                    <h3>Nous Contactons</h3>
+                    <p>Notre équipe prend contact avec votre filleul pour lui présenter nos solutions adaptées à ses besoins.</p>
+                </div>
+
+                <div class="step-arrow">→</div>
+
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">🎁</div>
+                    <h3>Profitez</h3>
+                    <p>Dès que votre filleul souscrit à un de nos services, vous recevez votre récompense !</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avantages -->
+    <section class="parrainage-benefits">
+        <div class="parrainage-container">
+            <h2 class="section-title">Vos Avantages</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3>Réduction Immédiate</h3>
+                    <p>Bénéficiez d'une <strong>réduction de 50€</strong> sur votre prochaine facture dès la souscription de votre filleul.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔄</div>
+                    <h3>Sans Limite</h3>
+                    <p>Parrainez autant de contacts que vous le souhaitez. Plus vous parrainez, plus vous économisez !</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">⭐</div>
+                    <h3>Bonus Fidélité</h3>
+                    <p>À partir de 5 parrainages réussis, profitez d'avantages exclusifs et de remises supplémentaires.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <h3>Simple & Rapide</h3>
+                    <p>Un formulaire simple à remplir, nous nous occupons du reste. Suivez vos parrainages en ligne.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Récompenses -->
+    <section class="parrainage-rewards">
+        <div class="parrainage-container">
+            <h2 class="section-title">Tableau des Récompenses</h2>
+            <div class="rewards-table">
+                <div class="reward-row reward-header">
+                    <div class="reward-col">Nombre de Parrainages</div>
+                    <div class="reward-col">Récompense par Parrainage</div>
+                    <div class="reward-col">Bonus Supplémentaire</div>
+                </div>
+                <div class="reward-row">
+                    <div class="reward-col">1 - 4</div>
+                    <div class="reward-col">50€ de réduction</div>
+                    <div class="reward-col">-</div>
+                </div>
+                <div class="reward-row highlight">
+                    <div class="reward-col">5 - 9</div>
+                    <div class="reward-col">50€ de réduction</div>
+                    <div class="reward-col">1 mois offert sur un service</div>
+                </div>
+                <div class="reward-row highlight">
+                    <div class="reward-col">10+</div>
+                    <div class="reward-col">75€ de réduction</div>
+                    <div class="reward-col">2 mois offerts + Support Premium</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulaire de parrainage -->
+    <section class="parrainage-form-section">
+        <div class="parrainage-container">
+            <h2 class="section-title">Parrainer un Contact</h2>
+            <div class="parrainage-form-wrapper">
+                <div class="form-intro">
+                    <h3>Prêt à Parrainer ?</h3>
+                    <p>Remplissez ce formulaire avec les informations de votre contact professionnel. Nous le contacterons dans les 48 heures.</p>
+                    <ul class="form-checklist">
+                        <li>✓ Traitement confidentiel des données</li>
+                        <li>✓ Approche personnalisée</li>
+                        <li>✓ Suivi de votre parrainage</li>
+                    </ul>
+                </div>
+
+                <div class="parrainage-form-container">
+                    <form id="parrainageForm">
+                        <h4>Vos Informations</h4>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="parrainNom">Votre Nom <span class="required">*</span></label>
+                                <input type="text" id="parrainNom" name="parrainNom" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="parrainPrenom">Votre Prénom <span class="required">*</span></label>
+                                <input type="text" id="parrainPrenom" name="parrainPrenom" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="parrainEmail">Votre Email <span class="required">*</span></label>
+                            <input type="email" id="parrainEmail" name="parrainEmail" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="parrainTelephone">Votre Téléphone <span class="required">*</span></label>
+                            <input type="tel" id="parrainTelephone" name="parrainTelephone" required>
+                        </div>
+
+                        <hr class="form-divider">
+
+                        <h4>Informations du Filleul</h4>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="filleulNom">Nom du Contact <span class="required">*</span></label>
+                                <input type="text" id="filleulNom" name="filleulNom" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="filleulPrenom">Prénom du Contact <span class="required">*</span></label>
+                                <input type="text" id="filleulPrenom" name="filleulPrenom" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="filleulEntreprise">Entreprise <span class="required">*</span></label>
+                            <input type="text" id="filleulEntreprise" name="filleulEntreprise" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="filleulEmail">Email du Contact <span class="required">*</span></label>
+                            <input type="email" id="filleulEmail" name="filleulEmail" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="filleulTelephone">Téléphone du Contact <span class="required">*</span></label>
+                            <input type="tel" id="filleulTelephone" name="filleulTelephone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="filleulBesoins">Besoins Identifiés</label>
+                            <select id="filleulBesoins" name="filleulBesoins">
+                                <option value="">Sélectionnez un besoin</option>
+                                <option value="internet">Internet / Connectivité</option>
+                                <option value="telephonie">Téléphonie</option>
+                                <option value="cybersecurite">Cybersécurité</option>
+                                <option value="hebergement">Hébergement / Cloud</option>
+                                <option value="global">Solution Globale</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="commentaires">Commentaires ou Informations Complémentaires</label>
+                            <textarea id="commentaires" name="commentaires" rows="4"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="acceptConditions" required>
+                                J'ai informé mon contact de cette recommandation et j'accepte les <a href="#" class="inline-link">conditions du programme de parrainage</a>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Envoyer mon Parrainage</button>
+                    </form>
+
+                    <div id="parrainageMessage" class="form-message"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="parrainage-faq">
+        <div class="parrainage-container">
+            <h2 class="section-title">Questions Fréquentes</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Qui peut participer au programme de parrainage ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Tous nos clients actuels peuvent participer au programme de parrainage. Il vous suffit d'être titulaire d'un contrat actif avec Zetark.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Quand vais-je recevoir ma récompense ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Votre récompense est appliquée sur votre facture suivante, dès que votre filleul a souscrit à un service et que son premier paiement a été effectué.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Y a-t-il une limite au nombre de parrainages ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Non, il n'y a aucune limite ! Plus vous parrainez, plus vous cumulez de récompenses et accédez à des avantages exclusifs.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Mon filleul bénéficie-t-il aussi d'avantages ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Oui ! Votre filleul bénéficie également d'une remise de bienvenue de 10% sur son premier mois d'abonnement.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Comment puis-je suivre mes parrainages ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Connectez-vous à votre espace client pour suivre l'état de vos parrainages en temps réel et consulter vos récompenses cumulées.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Zetark - Tous droits réservés</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

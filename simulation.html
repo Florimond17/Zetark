@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zetark - Simulation Tarifaire</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="nos-services.html">Nos Services</a>
+            <a href="qui-sommes-nous">Qui Sommes-Nous ?</a>
+            <a href="contact.html">Contact</a>
+            <a href="forfait.html">Nos Forfaits</a>
+            <a href="connection.html">Log In/Sign Up</a>
+        </nav>
+    </header>
+
+    <!-- Modal Nos Services -->
+    <div id="modalOverlay" class="modal-overlay">
+        <div class="modal-content">
+            <button id="closeModal" class="close-btn">&times;</button>
+            
+            <div class="services-grid">
+                <a href="#internet" class="service-card">
+                    <h3>Internet</h3>
+                    <p>Internet Par Fibre Dédiée, Mutualisée, Backup 4G, Partout En France Et Aux Meilleurs Prix.</p>
+                </a>
+
+                <a href="#telephonie" class="service-card">
+                    <h3>Téléphonie</h3>
+                    <p>Téléphonie IP, Téléphonie Mobile Avec Ou Sans Matériel. Studio Pour Vos Messages D'accueil. Avec Le Service En Plus.</p>
+                </a>
+
+                <a href="#cybersecurite" class="service-card">
+                    <h3>Cybersécurité</h3>
+                    <p>Antivirus, Chiffrement, Pare-Feu Et Sauvegarde Externalisée, Les Indispensables Du Quotidien.</p>
+                </a>
+
+                <a href="#hebergement" class="service-card">
+                    <h3>Hébergement</h3>
+                    <p>Partage De Fichiers, Serveurs Hébergés, Messagerie, Dématérialisation. Tout Pour La Productivité.</p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Simulation Section -->
+    <section class="simulation-section">
+        <div class="simulation-container">
+            <h1>Simulation Tarifaire</h1>
+            <p class="subtitle">Configurez votre offre et obtenez un devis instantané</p>
+
+            <form id="simulationForm">
+                <!-- Section Internet -->
+                <div class="form-section">
+                    <h2>Internet</h2>
+                    
+                    <div class="form-group">
+                        <label for="internetType">Type de connexion :</label>
+                        <select id="internetType" name="internetType">
+                            <option value="0">Aucun</option>
+                            <option value="49.99">Fibre Mutualisée - 49.99€/mois</option>
+                            <option value="99.99">Fibre Dédiée - 99.99€/mois</option>
+                            <option value="149.99">Fibre Dédiée Premium - 149.99€/mois</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="backup4g" name="backup4g" value="29.99">
+                            Backup 4G - 29.99€/mois
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Section Téléphonie -->
+                <div class="form-section">
+                    <h2>Téléphonie</h2>
+                    
+                    <div class="form-group">
+                        <label for="telephoneIP">Téléphonie IP :</label>
+                        <select id="telephoneIP" name="telephoneIP">
+                            <option value="0">Aucun</option>
+                            <option value="19.99">Forfait Basic - 19.99€/mois</option>
+                            <option value="39.99">Forfait Standard - 39.99€/mois</option>
+                            <option value="59.99">Forfait Premium - 59.99€/mois</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="nbMobiles">Nombre de lignes mobiles :</label>
+                        <input type="number" id="nbMobiles" name="nbMobiles" min="0" max="50" value="0">
+                        <small>15€/ligne/mois</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="studioMessage" name="studioMessage" value="99">
+                            Studio messages d'accueil - 99€ (unique)
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Section Cybersécurité -->
+                <div class="form-section">
+                    <h2>Cybersécurité</h2>
+                    
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="antivirus" name="antivirus" value="9.99">
+                            Antivirus Pro - 9.99€/mois
+                        </label>
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="parefeu" name="parefeu" value="29.99">
+                            Pare-feu Avancé - 29.99€/mois
+                        </label>
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="sauvegarde" name="sauvegarde" value="49.99">
+                            Sauvegarde Externalisée - 49.99€/mois
+                        </label>
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="chiffrement" name="chiffrement" value="19.99">
+                            Chiffrement des données - 19.99€/mois
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Section Hébergement -->
+                <div class="form-section">
+                    <h2>Hébergement</h2>
+                    
+                    <div class="form-group">
+                        <label for="serveur">Serveur hébergé :</label>
+                        <select id="serveur" name="serveur">
+                            <option value="0">Aucun</option>
+                            <option value="79.99">Serveur Basic - 79.99€/mois</option>
+                            <option value="149.99">Serveur Standard - 149.99€/mois</option>
+                            <option value="299.99">Serveur Premium - 299.99€/mois</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="messagerie" name="messagerie" value="5.99">
+                            Messagerie professionnelle - 5.99€/utilisateur/mois
+                        </label>
+                        <input type="number" id="nbUtilisateurs" name="nbUtilisateurs" min="0" max="100" value="0" class="sub-input">
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="partage" name="partage" value="39.99">
+                            Partage de fichiers - 39.99€/mois
+                        </label>
+                    </div>
+                </div>
+
+                <button type="button" id="calculateBtn" class="calculate-btn">Calculer le devis</button>
+            </form>
+
+            <!-- Résultat -->
+            <div id="result" class="result-section">
+                <h2>Votre Devis</h2>
+                <div class="price-breakdown">
+                    <div class="price-line">
+                        <span>Coût mensuel :</span>
+                        <span id="monthlyCost" class="price">0.00€</span>
+                    </div>
+                    <div class="price-line">
+                        <span>Frais uniques :</span>
+                        <span id="uniqueCost" class="price">0.00€</span>
+                    </div>
+                    <div class="price-line total">
+                        <span>Total première année :</span>
+                        <span id="yearCost" class="price-total">0.00€</span>
+                    </div>
+                </div>
+                <div class="result-details" id="resultDetails"></div>
+                <button id="sendQuoteBtn" class="send-btn">Envoyer le devis par email</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Zetark - Tous droits réservés</p>
+    </footer>
+
+    <script src="simulation.js"></script>
+</body>
+</html>
